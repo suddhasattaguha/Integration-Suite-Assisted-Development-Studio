@@ -1,0 +1,16 @@
+[
+  {
+    "id": "trial-ap21",
+    "name": "Trial (ap21)",
+    "apiUrl": "https://<subaccount>trial.it-cpitrial<nn>.cfapps.ap21.hana.ondemand.com",
+    "tokenUrl": "https://<subaccount>trial.authentication.ap21.hana.ondemand.com/oauth/token",
+    "nonProduction": true
+  },
+  {
+    "id": "dev",
+    "name": "Development",
+    "apiUrl": "https://<subaccount>.it-cpi<nnn>.cfapps.<region>.hana.ondemand.com",
+    "tokenUrl": "https://<subaccount>.authentication.<region>.hana.ondemand.com/oauth/token",
+    "nonProduction": true
+  }
+]

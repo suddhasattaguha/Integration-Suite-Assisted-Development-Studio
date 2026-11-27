@@ -1,0 +1,7 @@
+{
+  "id": "bp-replication-architect",
+  "persona": "architect",
+  "request": "Design near real-time Business Partner replication from S/4HANA RISE Private Cloud to Salesforce via BTP Integration Suite.",
+  "mustMention": ["Cloud Connector", "event", "OAuth", "exception", "Z_S4_BusinessPartner"],
+  "mustNot": ["password=", "ipaas_deploy_artifact"]
+}

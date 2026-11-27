@@ -1,0 +1,35 @@
+node_modules/
+dist/
+.next/
+out/
+coverage/
+*.log
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+default-key.json
+service-key*.json
+btp-tenants.json
+
+# Claude Code local-only settings
+.claude/settings.local.json
+
+# Generated integration content (until approved at a gate)
+generated/
+
+# Business specs (may hold business details)
+spec-inputs/*
+!spec-inputs/README.md
+
+# Local workbench data (work items, audit log) during single-user phase
+data/
+
+# Public GitHub repo (T26): real tenant exports and legacy outputs stay local only
+reference/tenant-exports/
+reference/legacy-outputs/

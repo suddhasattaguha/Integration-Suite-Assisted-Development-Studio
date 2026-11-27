@@ -1,0 +1,20 @@
+{
+  "name": "integration-suite-assisted-development-studio",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Delivery workbench for SAP BTP Integration Suite: staged work items, human gates, guardrails as configuration, skills and evals control center.",
+  "packageManager": "pnpm@10.28.0",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "pnpm -r run build",
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm -r run test",
+    "lint": "pnpm -r run lint"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "5.9.3",
+    "vitest": "^5.0.4"
+  }
+}
